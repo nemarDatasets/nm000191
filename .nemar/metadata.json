@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study F — 6x6 multi-paradigm, 3 sessions (10 healthy subjects)",
-  "description": "This dataset is Study F of the bigP3BCI collection, a large open P300-based brain-computer interface resource (Mainsah et al., 2025, PhysioNet). It contains 16-channel EEG recordings from 10 participants across 3 sessions using a 6x6 character speller grid with multiple stimulus paradigms. The dataset title describes the participants as healthy; the auto-generated README lists a clinical population (ALS) that appears to reflect the wider bigP3BCI collection, which includes participants with ALS in other studies, so users should consult the original PhysioNet documentation to confirm participant status. Target and non-target events are annotated with HED tags. The data support machine-learning benchmarking of P300 speller decoding.",
-  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier at 256 Hz from 16 channels placed according to the standard 10-20 montage. Participants used a visual P300 speller with online feedback in a laboratory setting. The protocol used calibration followed by testing, with target and non-target flashes as events.",
+  "description": "This dataset is a BIDS-formatted derivative of Study F from the bigP3BCI collection, a large public P300 brain-computer interface resource. It contains 16-channel EEG recorded with a g.USBamp at 256 Hz from 10 participants across 3 sessions. Participants used a 6x6 character speller with multiple stimulus paradigms, and events are labeled Target and NonTarget with HED annotations.",
+  "methods_description": "EEG was recorded with a g.tec g.USBamp amplifier at 256 Hz from 16 channels in a standard 10-20 montage. Participants performed a P300 speller task on a 6x6 grid, with calibration followed by online testing with feedback. Recordings were converted to BIDS BrainVision float32 format using MOABB.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,6 +35,9 @@
     },
     {
       "term": "event-related potentials"
+    },
+    {
+      "term": "amyotrophic lateral sclerosis"
     }
   ],
   "related_identifiers": [
@@ -70,18 +73,20 @@
     "eeg"
   ],
   "sizes": [
-    "1.90 GB (541 files)"
+    "2.61 GB (1081 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".jsonl",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "c5d2d33d37e352c0ccc80fb08a96f8c4f2048524244e4698976ea25d684e0ff3"
+  "source_hash": "25e9e26630efe0ab3d5ef43fe67e9d2c6bc50dca9837b7821895ea84f202e2a2"
 }
